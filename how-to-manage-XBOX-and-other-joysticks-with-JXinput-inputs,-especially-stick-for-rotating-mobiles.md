@@ -2,7 +2,7 @@ Hi,
 
 For participating to the JXInput effort development, here is what I wrote for my PC game. Stick inputs are smoothly filtered as follows. It is a low-pass filter.
 
-
+```java
 // Get some joystick inputs (XB360, ...) as sticks:
 
 // Threshold for moving and rotating objects
@@ -113,4 +113,4 @@ For participating to the JXInput effort development, here is what I wrote for my
           }
 	
 	} // end poll
- 
+ ```
